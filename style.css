@@ -63,3 +63,17 @@ nav a {
 nav a:hover {
     color: white;
 }
+.contact {
+    background-color: #1e293b;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 700px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.contact a {
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
